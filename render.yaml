@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: pawpilot
+    runtime: docker
+    plan: free
